@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Google credentials (JANGAN PERNAH UPLOAD)
+credentials.json
+*.json
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache & logs
+__pycache__/
+*.pyc
+*.log
+
+# VSCode config
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
